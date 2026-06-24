@@ -1,0 +1,26 @@
+distance_mi = 0
+is_raining = False
+has_bike = False
+has_car = False
+has_ride_share_app = False
+
+# 4. Se la distanza è un valore falso (ovvero 0)
+if distance_mi == 0:
+    print(False)
+
+# 5. Distanza inferiore o uguale a 1 miglio E non piove
+elif distance_mi <= 1 and is_raining == False:
+    print(True)
+
+# 6. Distanza tra 1 e 6 miglia, ha una bici E non piove
+# (Ho corretto il tuo 'or' in 'and' e aggiunto il controllo della bici)
+elif distance_mi > 1 and distance_mi <= 6 and has_bike == True and is_raining == False:
+    print(True)
+
+# 7. Distanza superiore a 6 miglia e (ha l'auto OPPURE l'app)
+elif distance_mi > 6 and (has_car == True or has_ride_share_app == True):
+    print(True)
+
+# Altrimenti (per tutti gli altri casi non ottimali), la risposta è False
+else:
+    print(False)
